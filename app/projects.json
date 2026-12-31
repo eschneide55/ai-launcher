@@ -1,0 +1,11 @@
+{
+  "categories": [
+    {
+      "name": "General",
+      "projects": [
+        {"name":"General","path":"~\\Claude\\General"},
+        {"name":"AI Launcher","path":"~\\Claude\\AI Launcher","page":"wiki/projects/claude-workspace.md"}
+      ]
+    }
+  ]
+}

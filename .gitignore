@@ -1,0 +1,26 @@
+# Layer 1, chats: the repo ai-chats, checked out here by app\Sync.ps1 (never committed on main)
+/raw/chats/
+
+# This computer only (.brain is the search index of the memory, made from the files at any time)
+/.brain/
+/app/local.json
+/app/history-state.json
+/app/sync.log
+/app/sync-task.json
+*.bak
+
+# Never on GitHub
+.env
+*.pem
+*.key
+credentials*.json
+.credentials.json
+
+# Build output and tool clutter in project folders
+node_modules/
+build/
+Thumbs.db
+desktop.ini
+.obsidian/workspace*.json
+ModuleAnalysisCache
+**/Microsoft/Windows/PowerShell/

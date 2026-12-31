@@ -1,0 +1,6 @@
+# Keep files exactly as written on Windows (no line-ending changes).
+* -text
+# The wiki log is append-only: when both computers add entries, keep both.
+wiki/log.md merge=union
+wiki/log-archive/*.md merge=union
+app/chat-topics.json merge=union
